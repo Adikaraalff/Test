@@ -1,0 +1,1 @@
+alert(document.cookie.split('; ').find(c=>c.startsWith('ci_session')));
